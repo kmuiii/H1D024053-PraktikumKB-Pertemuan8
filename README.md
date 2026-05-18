@@ -11,6 +11,7 @@ Repositori ini berisi implementasi algoritma Jaringan Saraf Tiruan (JST) yang di
 
 ## Hasil
 ![image](/img/accuration_loss.png)
+
 Berdasarkan grafik tersebut, dapat disimpulkan bahwa model mengalami peningkatan performa yang sangat baik, ditandai dengan nilai accuracy dan validation accuracy yang mendekati 100% serta loss yang terus menurun hingga hampir nol. Perbedaan antara training dan validation juga kecil, sehingga model terlihat stabil dan tidak mengalami overfitting yang berarti.
 
 ## Cara Menjalankan Program
